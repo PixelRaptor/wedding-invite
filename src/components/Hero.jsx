@@ -18,7 +18,6 @@ export default function Hero() {
       </div>
       <div className="hero-actions">
         <a href="#programme" className="btn">View programme</a>
-        <a href="#rsvp" className="btn btn-outline">RSVP</a>
       </div>
       <div className="scroll-cue" aria-hidden="true">⌄</div>
     </header>

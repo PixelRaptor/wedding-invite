@@ -6,8 +6,6 @@ import Countdown from './components/Countdown.jsx'
 import Details from './components/Details.jsx'
 import Schedule from './components/Schedule.jsx'
 import DressCode from './components/DressCode.jsx'
-import Rsvp from './components/Rsvp.jsx'
-import Faq from './components/Faq.jsx'
 import Providers from './components/Providers.jsx'
 import Reveal from './components/Reveal.jsx'
 import details from './weddingDetails.js'
@@ -26,8 +24,6 @@ export default function App() {
         <Reveal><Details /></Reveal>
         <Reveal><Schedule /></Reveal>
         <Reveal><DressCode /></Reveal>
-        <Reveal><Rsvp /></Reveal>
-        <Reveal><Faq /></Reveal>
         <Reveal><Providers /></Reveal>
       </main>
       <footer className="footer">

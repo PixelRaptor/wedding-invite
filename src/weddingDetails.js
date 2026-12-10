@@ -108,20 +108,7 @@ const weddingDetails = {
     colours: ['#1f3d2b', '#3f6b4c', '#7fa27f', '#b9cfb2', '#e8efe3'],
   },
 
-  rsvp: {
-    deadline: '[RSVP date]',
-    // Option A: a form service URL (e.g. Formspree) — responses are POSTed as JSON
-    formEndpoint: '',
-    // Option B: if no endpoint is set, submitting opens an email to this address
-    email: '[rsvp@example.com]',
-  },
 
-  faqs: [
-    { q: 'Can I bring a plus one?', a: '[Your answer here]' },
-    { q: 'Are children welcome?', a: '[Your answer here]' },
-    { q: 'Is there parking at the venue?', a: '[Your answer here]' },
-    { q: 'Do you have a gift registry?', a: '[Your answer here]' },
-  ],
 
   closing: 'Thank you for celebrating with us',
 }
